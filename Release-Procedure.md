@@ -25,6 +25,6 @@ There will be no incompatible API pushes that do not either have:
 
 ## Branches ##
 
-* The `master` branch contains the production-ready code. It is updated for version releases and hotfixes only.
-* The `develop branch hosts the most recent version of the code, with all finished features integrated together. `develop` should always be in consensus with `master`, and it should not break often.
-* 'Feature' branches
+* The **master** branch contains the production-ready code. It is updated for version releases and hotfixes only.
+* The **develop** branch hosts the most recent version of the code, with all finished features integrated together. `develop` should always be in consensus with `master`, and it should not break often.
+* '**Feature**' branches
