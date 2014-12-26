@@ -17,13 +17,13 @@
 * Post to social media
 * SMS and mailing list notifications
 
-### Backwards Incompatible API Changes ###
+## API ##
 There will be no incompatible API pushes that do not either have:
 * A well known set cut over date in the future
 * Or, a deprecation process where the old API is supported for an amount of time
 
 
-== Branches ==
+## Branches ##
 
 * The `master` branch contains the production-ready code. It is updated for version releases and hotfixes only.
 * The `develop branch hosts the most recent version of the code, with all finished features integrated together. `develop` should always be in consensus with `master`, and it should not break often.
