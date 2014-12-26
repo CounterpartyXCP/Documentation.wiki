@@ -1,4 +1,4 @@
-== Release Procedure == 
+## Release Procedure ##
 **@adamkrellenstein:**
 * Update `CHANGELOG.md`
 * Update `lib.config.py`: `VERSION_*`
@@ -14,7 +14,7 @@
 * SMS and mailing list notifications
 
 
-== Release Procedure (alternate) ==
+## Release Procedure (alternate) ##
 
 Preceding a new version release, the following should occur:
 
@@ -26,11 +26,11 @@ Preceding a new version release, the following should occur:
 
 [https://forums.counterparty.co/index.php/topic,445.0.html Thread with new version announcements] is available at forums.counterparty.co. 
 
-== Backwards Incompatible API Changes ==
+## Backwards Incompatible API Changes ##
 
 There will be no incompatible API pushes that do not either have:
-# A well known set cut over date in the future
-# Or, a deprecation process where the old API is supported for an amount of time
+* A well known set cut over date in the future
+* Or, a deprecation process where the old API is supported for an amount of time
 
 == Branches ==
 All Counterparty code repositories have two primary branches:
