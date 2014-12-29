@@ -38,7 +38,7 @@
 * API reference
 * Counterwallet Integration
 * [Exchange Integration](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Counterparty-(XCP)-Exchange-Integration)
-* [CLI Examples](https://github.com/CounterpartyXCP/Community/wiki/CLI-Example-Usage)
+* [CLI Examples](https://github.com/CounterpartyXCP/OfficialWiki/wiki/CLI-Example-Usage)
 * [Bounties](https://github.com/CounterpartyXCP/Community/wiki/Bounties)
 
 ### Repositories
