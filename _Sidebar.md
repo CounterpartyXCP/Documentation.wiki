@@ -28,7 +28,7 @@
 ### Counterwallet 
 
 * [Meta Book](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Counterwallet-Meta-Book)
-* [Features and Specs](https://github.com/CounterpartyXCP/Community/wiki/Counterwallet-Features-and-Specifications)
+* [Features and Specs](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Counterwallet-Features-and-Specifications)
 * [L18N/Translation](https://github.com/CounterpartyXCP/Community/wiki/Counterwallet-Localization-and-Translation)
 
 ### Developer Guide
