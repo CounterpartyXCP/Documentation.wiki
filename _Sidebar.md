@@ -37,7 +37,7 @@
 * [Release Procedure](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Release-Procedure)
 * API reference
 * Counterwallet Integration
-* [Exchange Integration](https://github.com/CounterpartyXCP/Community/wiki/Counterparty-(XCP)-Exchange-Integration)
+* [Exchange Integration](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Counterparty-(XCP)-Exchange-Integration)
 * [CLI Examples](https://github.com/CounterpartyXCP/Community/wiki/CLI-Example-Usage)
 * [Bounties](https://github.com/CounterpartyXCP/Community/wiki/Bounties)
 
