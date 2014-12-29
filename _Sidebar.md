@@ -15,7 +15,7 @@
   * bitcoind
   * counterpartyd
     * [Quick Start](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Quick-Start-(technical))
-    * [Installation](https://github.com/CounterpartyXCP/Community/wiki/Installation)
+    * [Installation](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Installation)
     * [Basic Usage](https://github.com/CounterpartyXCP/Community/wiki/Basic-Usage)
     * [Upgrades] (https://github.com/CounterpartyXCP/Community/wiki/Upgrades)
   * counterblockd    
