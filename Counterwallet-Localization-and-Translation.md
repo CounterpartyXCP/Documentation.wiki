@@ -3,10 +3,7 @@ Counterwallet has been translated into several languages, but new strings get ad
 ##How to enable language translations in Counterwallet
 
 * Install Federated Node (or standalone Counterwallet, if you know how)
-* Create (or edit, if it exists) `counterwallet.conf.json` (default location: `/home/xcp`) and enable desired languages. Sample translation-related configuration can be found here:
-```
-https://github.com/CounterpartyXCP/counterwallet/blob/develop/counterwallet.conf.json.example
-```
+* Create (or edit, if it exists) `counterwallet.conf.json` (default location: `/home/xcp`) and enable desired languages. A translation-related sample configuration file can be found [here](https://github.com/CounterpartyXCP/counterwallet/blob/develop/counterwallet.conf.json.example).
 
 ##Q&A
 ###I want to translate Counterwallet to my language
