@@ -1,5 +1,14 @@
 Counterwallet has been translated into several languages, but new strings get added periodically so existing languages need to be kept up to date while new need translators and reviewers.
 
+##How to enable language translations in Counterwallet
+
+* Install Federated Node (or standalone Counterwallet, if you know how)
+* Create (or edit, if it exists) `counterwallet.conf.json` (default location: `/home/xcp`) and enable desired languages. Sample translation-related configuration can be found here:
+```
+https://github.com/CounterpartyXCP/counterwallet/blob/develop/counterwallet.conf.json.example
+```
+
+##Q&A
 ###I want to translate Counterwallet to my language
 
 Translation is hosted at [Transifex](https://www.transifex.com/projects/p/counterwallet/). Open an account (or login with Github) and contribute as a translator or reviewer.
