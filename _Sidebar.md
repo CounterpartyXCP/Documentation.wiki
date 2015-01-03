@@ -20,7 +20,7 @@
     * [Upgrades] (https://github.com/CounterpartyXCP/Community/wiki/Upgrades)
   * counterblockd    
 * Getting Started
-  * Installation
+  * [Installation](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Installation)
   * Building counterpartyd
   * Building a Federated Node
   * Upgrades
