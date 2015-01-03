@@ -17,7 +17,7 @@
     * [Quick Start](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Quick-Start-(technical))
     * [Installation](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Installation)
     * [Basic Usage](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Basic-Usage)
-    * [Upgrades] (https://github.com/CounterpartyXCP/Community/wiki/Upgrades)
+    * [Upgrades] (https://github.com/CounterpartyXCP/OfficialWiki/wiki/Upgrades)
   * counterblockd    
 * Getting Started
   * [Installation](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Installation)
