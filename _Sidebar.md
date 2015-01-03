@@ -4,9 +4,7 @@
  * [What is Counterparty?](https://github.com/CounterpartyXCP/Community/wiki/What-is-Counterparty%3F)
  * **Counterparty Features**
    * [Assets](https://github.com/CounterpartyXCP/Community/wiki/Assets)
-      * [Enh. Asset Info](https://github.com/CounterpartyXCP/Community/wiki/Enhanced-Asset-Info)
     * Bets
-       * [Enh. Feed Info](https://github.com/CounterpartyXCP/Community/wiki/Enhanced-Feed-Info)
     * Smart Contracts
 
 ### Technology
@@ -51,6 +49,8 @@
 
 ### Community How-To's
 * [How to Buy and Sell XCP and Tokens](https://github.com/CounterpartyXCP/Community/wiki/How-to-Buy-and-Sell-XCP-and-Counterparty-listed-Tokens)
+* [How to access testnet using Counterwallet on Federated Node?](https://github.com/CounterpartyXCP/CommunityWiki/wiki/How-to-access-testnet-using-Counterwallet-on-Federated-Node%3F)
+* [How to send Counterparty assets in bulk](https://github.com/CounterpartyXCP/CommunityWiki/wiki/sendmany:-script-for-bulk-Counterparty-asset-sending)
 
 ### Other Resources
 
