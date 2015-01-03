@@ -2,6 +2,10 @@
 an automated approach to counterpartyd installation for Windows and Ubuntu
 Linux, use the [build system](http://counterparty.io/docs/build-system/).**
 
+_Installation on alternative operating systems: Ubuntu 14.04 is the default OS for Counterparty software, but counterpartyd is known to run on other versions of Ubuntu and even other OS as well._
+* _Stand-alone `counterpartyd`: [ArchLinux](https://github.com/CounterpartyXCP/CommunityWiki/wiki/Counterpartyd-on-ArchLinux), [Debian](https://github.com/CounterpartyXCP/CommunityWiki/wiki/Counterpartyd-on-Debian), OS X_
+* _[How to choose?](https://github.com/CounterpartyXCP/CommunityWiki/wiki/Counterparty-Glossary,-Sites-and-Repositories) - page with overview of software packages and installation options for System Administrators and Developers_
+
 In order for counterpartyd to function, it must be able to communicate with a
 running instance of Bitcoin Core, which handles many Bitcoin‐specific matters
 on its behalf, including all wallet and private key management. For such
