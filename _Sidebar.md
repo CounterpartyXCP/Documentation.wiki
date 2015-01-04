@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/CounterpartyXCP/Community/wiki)
  * [What is Counterparty?](https://github.com/CounterpartyXCP/Community/wiki/What-is-Counterparty%3F)
+ * [Official Protocol Specification](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Official-Protocol-Specification)
  * **Counterparty Features**
    * [Assets](https://github.com/CounterpartyXCP/Community/wiki/Assets)
     * Bets
@@ -11,7 +12,7 @@
 
 * Components
   * bitcoind
-  * counterpartyd
+  * [counterpartyd](https://github.com/CounterpartyXCP/OfficialWiki/wiki/counterpartyd-API)
     * [Quick Start](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Quick-Start-(technical))
     * [Installation](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Installation)
     * [Basic Usage](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Basic-Usage)
