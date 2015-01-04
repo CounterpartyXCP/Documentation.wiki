@@ -16,10 +16,6 @@ To get ``counterpartyd`` installed and set up on your computer, you have two opt
 
 Interacting with the API
 =========================
-
-.. warning::
-
-    This API documentation is still in an early state. It contains errors, omissions, etc., and could change drastically at any time.
     
 
 Overview
