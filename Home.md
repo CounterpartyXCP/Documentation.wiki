@@ -1,1 +1,1 @@
-Welcome to the OfficialWiki wiki!
+Welcome to the Official Counterparty wiki!
