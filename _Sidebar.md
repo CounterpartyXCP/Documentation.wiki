@@ -1,6 +1,6 @@
 ### Basics
 
-* [Home](https://github.com/CounterpartyXCP/Community/wiki)
+* [Home](https://github.com/CounterpartyXCP/OfficialWiki/wiki)
  * [What is Counterparty?](https://github.com/CounterpartyXCP/Community/wiki/What-is-Counterparty%3F)
  * [Official Protocol Specification](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Official-Protocol-Specification)
  * **Counterparty Features**
