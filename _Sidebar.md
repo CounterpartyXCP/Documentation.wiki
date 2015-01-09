@@ -17,7 +17,9 @@
     * [Installation](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Installation)
     * [Basic Usage](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Basic-Usage)
     * [Upgrades] (https://github.com/CounterpartyXCP/OfficialWiki/wiki/Upgrades)
+    * [Release Notes](https://github.com/CounterpartyXCP/counterpartyd/releases)
   * counterblockd    
+    * [Release Notes](https://github.com/CounterpartyXCP/counterblockd/releases)
 * Getting Started
   * [Installation](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Installation)
   * Building counterpartyd
@@ -29,10 +31,10 @@
 * [Meta Book](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Counterwallet-Meta-Book)
 * [Features and Specs](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Counterwallet-Features-and-Specifications)
 * [L18N/Translation](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Counterwallet-Localization-and-Translation)
+* [Release Notes](https://github.com/CounterpartyXCP/counterwallet/releases)
 
 ### Developer Guide
 
-* [Release Documents](https://github.com/CounterpartyXCP/counterpartyd/releases)
 * [Release Procedure](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Release-Procedure)
 * API reference
 * Counterwallet Integration
