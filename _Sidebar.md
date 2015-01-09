@@ -20,6 +20,8 @@
     * [Release Notes](https://github.com/CounterpartyXCP/counterpartyd/releases)
   * counterblockd    
     * [Release Notes](https://github.com/CounterpartyXCP/counterblockd/releases)
+  * counterpartyd_build
+    * [Release Notes](https://github.com/CounterpartyXCP/counterpartyd_build/releases)
 * Getting Started
   * [Installation](https://github.com/CounterpartyXCP/OfficialWiki/wiki/Installation)
   * Building counterpartyd
