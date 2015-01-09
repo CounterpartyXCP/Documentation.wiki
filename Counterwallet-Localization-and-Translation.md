@@ -3,7 +3,7 @@ Counterwallet has been translated into several languages, but new strings get ad
 ##How to enable language translations in Counterwallet
 
 * Install Federated Node (or standalone Counterwallet, if you know how.)
-* Create (or edit, if it exists) `counterwallet.conf.json` (default location: `/home/xcp`) and enable desired languages. A translation-related sample configuration file can be found [here](https://github.com/CounterpartyXCP/counterwallet/blob/develop/counterwallet.conf.json.example). Note that the example is not a complete settings file. Other settings can be found in Federated Node documentation. Without non-default languages enabled, only English is be available.
+* Create (or edit, if it exists) `counterwallet.conf.json` (default location: `/home/xcp/counterwallet`) and enable desired languages. A translation-related segment of this configuration file can be found [here](https://github.com/CounterpartyXCP/counterwallet/blob/develop/counterwallet.conf.json.example). Note that the example is not a complete settings file. Other settings can be found in Federated Node documentation. Without non-default languages enabled, only English is be available.
 * You may need to download translation files from Transifex, either manually or by using the Transifex client. If you enabled other languages but Counterwallet is not showing the little flags, then in Counterwallet 1.6.0 installed on Federated Node that can be accomplished from under `/home/xcp/counterwallet` like so:
 ```
 sudo su -s /bin/bash -c 'grunt transifex --force' xcp
