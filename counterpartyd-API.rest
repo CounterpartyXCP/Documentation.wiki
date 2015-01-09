@@ -626,7 +626,7 @@ Sign a transaction created with the Action/Write API.
 
 **Parameters:**
 
-  * **tx_hex (string, required):** A hex-encoded raw transaction (which was created via one of the ``create_`` calls).
+  * **unsigned_tx_hex (string, required):** A hex-encoded raw transaction (which was created via one of the ``create_`` calls).
   * **privkey (string):** The private key in WIF format to use for signing the transaction. If not provided,
     the private key must to be known by the ``bitcoind`` wallet.
   
