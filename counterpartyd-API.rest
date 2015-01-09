@@ -382,7 +382,7 @@ then have two approaches with respect to broadcasting the transaction on the net
   set to None. This method will then return the signed hex transaction, which you can then broadcast using the ``broadcast_tx``
   API method.
 - If the private key you need to sign the raw transaction is *not* in the local ``bitcoind`` ``wallet.dat``, you must first sign
-  the transaction yourself (or, alternatively, you can call the ``unsigned_tx_hex`` API method and specify
+  the transaction yourself (or, alternatively, you can call the ``sign_tx`` API method and specify
   the private key string to it, and ``counterpartyd`` will sign it for you). In either case, once you have the signed,
   hex-encoded transaction string, you can then call the ``broadcast_tx`` API method, which will then broadcast the transaction on the
   Bitcoin network for you.
@@ -626,7 +626,7 @@ Sign a transaction created with the Action/Write API.
 
 **Parameters:**
 
-  * **unsigned_tx_hex (string, required):** A hex-encoded raw transaction (which was created via one of the ``create_`` calls).
+  * **tx_hex (string, required):** A hex-encoded raw transaction (which was created via one of the ``create_`` calls).
   * **privkey (string):** The private key in WIF format to use for signing the transaction. If not provided,
     the private key must to be known by the ``bitcoind`` wallet.
   
