@@ -18,6 +18,8 @@ Note that the syntaxes for the countpartyd and the Bitcoin Core configuration fi
 
         rpcuser=bitcoinrpc
         rpcpassword=PASSWORD
+        rpcthreads=1000
+        rpctimeout=300
         testnet=1
         txindex=1
         server=1
